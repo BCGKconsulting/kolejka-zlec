@@ -1,0 +1,54 @@
+{
+  "kolejnosc": [
+    "subskrypcja",
+    "antigravity",
+    "api"
+  ],
+  "wlaczone": {
+    "antigravity": true,
+    "subskrypcja": false,
+    "api": false
+  },
+  "subskrypcja": {
+    "konto": null,
+    "konta": {
+      "A": {
+        "config_dir": "C:/Users/<uzytkownik>/.claude"
+      },
+      "B": {
+        "config_dir": "C:/Users/<uzytkownik>/.claude-b"
+      }
+    },
+    "model_domyslny": "opus",
+    "max_tur": 80,
+    "timeout_min": 90,
+    "terminal": "zawsze"
+  },
+  "api": {
+    "model_domyslny": "sonnet",
+    "max_usd": 5.0,
+    "max_tur": 200,
+    "terminal": "zawsze"
+  },
+  "wiadra": {
+    "antigravity": {
+      "pojemnosc": 6,
+      "odnowa_min": 20
+    },
+    "subskrypcja": {
+      "rownolegle": 2
+    },
+    "api": {
+      "rownolegle": 2,
+      "dzienny_limit_usd": 20
+    },
+    "termika": {
+      "prog_c": 90,
+      "wlaczona": true
+    },
+    "lokalne": {
+      "max_razem": 2
+    },
+    "max_czekanie_min": 60
+  }
+}

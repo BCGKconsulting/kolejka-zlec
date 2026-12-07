@@ -1,0 +1,39 @@
+{
+  "model_domyslny": {"kod": "neon-high", "recenzja": "sonnet", "dokument": "neon-medium"},
+  "git_bash": "C:\\Program Files\\Git",
+  "ping_pul": "agent_0002",
+  "pasy": {
+    "agent_0001": {
+      "zrodlo": "C:\\sciezka\\do\\twojego\\repozytorium",
+      "galaz": "main",
+      "wyklucz": ["dane_prywatne/"],
+      "zakazane_wzorce": ["scripts/*"],
+      "moduly": ["node_modules"],
+      "testy": {"katalog": "."},
+      "rownolegle": 2,
+      "bramka": {
+        "katalog": ".",
+        "polecenia": [
+          ["npm", "run", "test"],
+          {"polecenie": ["python", "-m", "unittest", "discover", "-s", "tests"], "katalog": ".",
+           "gdy_sciezki": ["src/"]}
+        ],
+        "przy_zakazanych": {
+          "gdy_tylko": ["scripts/*"],
+          "polecenia": [
+            {"polecenie": ["python", "-m", "unittest", "discover", "-s", "tests", "-p", "test_scripts_*.py"],
+             "katalog": "."}
+          ]
+        },
+        "powtorz_oblane": 1,
+        "timeout_min": 30,
+        "limit_linii": 400,
+        "limit_plikow": 15
+      }
+    },
+    "agent_0002": {
+      "bez_repo": true,
+      "rownolegle": 3
+    }
+  }
+}

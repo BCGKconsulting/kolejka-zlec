@@ -1,0 +1,22 @@
+# Prawdziwa konfiguracja (w repo sa tylko przyklady *.example.json)
+_narzedzia/pasy.json
+_narzedzia/wykonawcy.json
+
+# Stan kolejki, logi i dane robocze tworzone w czasie dzialania
+_logi/
+_bramki/
+_nowe.json
+_nowe.json.bad
+agent_*/
+
+# Zewnetrzny uruchamiacz wykonawcy api (domyslne miejsce, patrz README)
+_sdk_run/
+
+# Python
+__pycache__/
+*.pyc
+*.tmp
+
+# Sekrety
+.env
+.env.*
