@@ -279,3 +279,7 @@ python -I -m unittest discover -s tests
 ```
 Testy pracują w katalogach tymczasowych i nie ruszają prawdziwej kolejki (pilnuje tego `tests\test_zzz_straznik_korzenia.py`).
 Pełny przebieg trwa kilka–kilkanaście minut (testy bramki zakładają repozytoria git).
+
+## Licencja
+
+MIT, zob. plik `LICENSE`.
